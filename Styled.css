@@ -1,0 +1,12 @@
+body {
+  font-family: monospace;
+  font-size: 20px;
+  background-color: black;
+  text-align: center;
+  color: lime
+}
+footer {
+  color: green;
+  font-size: 5px;
+  font-family: monospace;
+}
